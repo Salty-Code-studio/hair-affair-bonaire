@@ -954,7 +954,7 @@ let tick=false;const onScroll=()=>{if(tick)return;tick=true;requestAnimationFram
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 requestAnimationFrame(()=>setTimeout(()=>root.classList.add('loaded'),60));
 document.querySelectorAll('.facts b').forEach(b=>b.dataset.final=b.textContent);
-window.__revealAll=()=>{root.classList.add('loaded');cu.disconnect();document.querySelectorAll('.facts b').forEach(b=>b.textContent=b.dataset.final);document.querySelectorAll('.split,[data-motion],.stg,.spec').forEach(e=>e.classList.add('in'))};
+window.__revealAll=()=>{root.classList.add('loaded');cu.disconnect();document.querySelectorAll('.facts b').forEach(b=>b.textContent=b.dataset.final);document.querySelectorAll('.split,[data-motion],.stg,.spec,.rv').forEach(e=>e.classList.add('in'))};
 })();
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
