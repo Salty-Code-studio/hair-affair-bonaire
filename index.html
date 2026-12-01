@@ -522,6 +522,11 @@ body.bk-open{overflow:hidden}
   .c2 .im,.c3 .im{aspect-ratio:4/3}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+/* phones: no photo motion, no gallery arrows */
+@media (max-width:760px){
+#results .arrows{display:none}
+#results .rv,.track.stg>*,[data-motion="clip"],[data-motion="clip"] img,[data-par],.m-on .hero .pic img:first-child,.m-on .partner,.tcard .wimg img{opacity:1!important;transform:none!important;translate:none!important;clip-path:none!important;transition:none!important}
+}
 </style>
 </head>
 <body id="top">
